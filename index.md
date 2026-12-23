@@ -1,22 +1,22 @@
 # Privacy Policy for World Quizzer
 
-_Last updated: 2026-11-26_
+_Last updated: 2026-12-23_
 
 World Quizzer ("the app") is a geography quiz game for iPhone, iPad and Android. This policy explains what data the app handles. It is the same on every platform; where the apps differ, this policy says so.
 
 ## Data stored on your device
 
-The app saves the following locally on your device, using the phone's standard app storage (`UserDefaults` on iPhone and iPad, `SharedPreferences` on Android). Apart from the ad consent answer noted in the list, this data never leaves your device unless you choose to send feedback or report a question (see below):
+The app saves the following locally on your device, using the phone's standard app storage (`UserDefaults` on iPhone and iPad, `SharedPreferences` on Android). The app keeps these records on your device. The sections below explain what information is also sent for usage counts, advertising and reports.
 
 - Your quiz score history and best results, and any names you type for the leaderboards
 - Your review list ("Review mistakes"): the countries, US states and UK counties you've missed on the map, and the flags and capitals you've got wrong, in any quiz
 - Your selected quiz category preferences and app settings (appearance, sounds, voice, mute, reminder time)
 - Any custom quizzes you've built
 - Your hangar choices: the vehicles, paint colour and flag or sticker you picked for the journey
-- Your Daily Quiz progress: the days you've played and your scores, your streak (including any missed day you brought back with the streak saver, see "Advertising"), where you are on the journey, your passport and achievement stamps, and today's questions with your answers (so you can review them)
+- Your Daily Quiz progress: the days you've played and your scores, your streak (including any missed day you brought back with the streak saver, see "Advertising"), where you are on the journey, your passport and achievement stamps, and the topic and result of each question for trip summaries, and today’s questions with your answers for review
 - The latest copy of the app's ad settings, and, in the UK and European Economic Area, your answer on Google's ad consent form, which is passed to Google with ad requests so your choice is respected (see "Advertising" below)
 
-None of this data is linked to your identity, shared with the developer, or used for tracking. It can be cleared at any time by deleting the app.
+You can clear these local records by deleting the app.
 
 ## Daily Quiz reminders
 
@@ -44,7 +44,7 @@ If you tap "Register interest" on an upcoming Pro feature, the app sends only th
 
 The ads are provided by Google AdMob. The app shows:
 
-- A small banner under the question in multiple-choice quizzes (Capitals, Flags, US States, Pub Quiz, Review mistakes and the Daily Quiz). There are no ads on the map quizzes, the menus or the results.
+- A small banner under the question in multiple-choice quizzes (Capitals, Flags, US States, Random Trivia, Review mistakes and the Daily Quiz). There are no ads on the map quizzes, the menus or the results.
 - A full-screen ad now and then when you finish a quiz round, never within three minutes of the last one. The Daily Quiz shows only its banner, with no full-screen ads.
 - The streak saver: if you miss one day of the Daily Quiz, the app offers to bring your streak back if you choose to watch a short video ad. This is entirely optional. If no video is available, it shows an ordinary ad instead, or restores the streak with no ad at all when there's no connection.
 
@@ -54,13 +54,16 @@ If you're in the UK or the European Economic Area, Google's consent form asks fo
 
 ## Anonymous usage counts
 
-To learn which quizzes people play, the app sends a few anonymous counts to TelemetryDeck (TelemetryDeck GmbH, Germany), a privacy-focused analytics service:
+To improve World Quizzer, we use TelemetryDeck (TelemetryDeck GmbH, Germany) to count:
 
-- when a quiz round is finished: which quiz it was (for example "Flags, Europe") and the score;
-- when a Daily Quiz is finished: the score;
-- when a streak is saved: whether by a video, another ad, or for free.
+- Completed quizzes, including practice and Review Mistakes rounds, with the quiz type and score. Custom quiz names and identifiers are excluded.
+- Completed Daily Quizzes and their scores.
+- Times you open the Daily Quiz answer review. We do not send the individual answers.
+- Successful streak restores and whether you used a video, another ad or a free restore.
 
-Each count also says which version of the app it came from, and whether it was the iPhone and iPad app or the Android app. Nothing else is sent: no name, no account, no advertising ID, no device details and no location. There is no ID that stays with your device. The app makes up a new random one each time it starts, so counts from different days can't be linked to the same person or phone. You can turn this off in Settings, under "Share anonymous usage counts".
+Each event includes the app version, platform, activity category and whether this is the first time this installation has counted that activity today (midnight to midnight UTC). This helps us estimate how many devices use each feature each day. The app stores the day and a short list of counted categories locally, replacing the list on the next day you share an event. It sends only a yes or no flag for each event, not the stored list or date.
+
+The app generates fresh random identifiers each time it starts. It sends no lasting analytics ID, name, account, advertising ID, device model or location. You can stop these counts at any time by turning off “Share anonymous usage counts” in Settings.
 
 ## No tracking
 
