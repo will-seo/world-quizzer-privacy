@@ -1,6 +1,6 @@
 # Privacy Policy for World Quizzer
 
-_Last updated: 2026-12-23_
+_Last updated: 2026-12-27_
 
 World Quizzer ("the app") is a geography quiz game for iPhone, iPad and Android. This policy explains what data the app handles. It is the same on every platform; where the apps differ, this policy says so.
 
@@ -12,7 +12,7 @@ The app saves the following locally on your device, using the phone's standard a
 - Your review list ("Review mistakes"): the countries, US states and UK counties you've missed on the map, and the flags and capitals you've got wrong, in any quiz
 - Your selected quiz category preferences and app settings (appearance, sounds, voice, mute, reminder time)
 - Any custom quizzes you've built
-- Your hangar choices: the vehicles, paint colour and flag or sticker you picked for the journey
+- Your chosen vehicles and each vehicle’s main colour, accent colour and sticker. Earlier versions may also have saved a flag.
 - Your Daily Quiz progress: the days you've played and your scores, your streak (including any missed day you brought back with the streak saver, see "Advertising"), where you are on the journey, your passport and achievement stamps, and the topic and result of each question for trip summaries, and today’s questions with your answers for review
 - The latest copy of the app's ad settings, and, in the UK and European Economic Area, your answer on Google's ad consent form, which is passed to Google with ad requests so your choice is respected (see "Advertising" below)
 
@@ -56,6 +56,7 @@ If you're in the UK or the European Economic Area, Google's consent form asks fo
 
 To improve World Quizzer, we use TelemetryDeck (TelemetryDeck GmbH, Germany) to count:
 
+- From version 1.0.22, the first time you open the app after installation. The app checks the version saved on your device and signs of earlier play to skip updates. Reinstalling or clearing app data can count as another first open.
 - Completed quizzes, including practice and Review Mistakes rounds, with the quiz type and score. Custom quiz names and identifiers are excluded.
 - Completed Daily Quizzes and their scores.
 - Times you open the Daily Quiz answer review. We do not send the individual answers.
